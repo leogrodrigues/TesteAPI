@@ -1,0 +1,25 @@
+{
+  "name": "playwright-api-automation",
+  "version": "1.0.0",
+  "description": "Automação de testes de API RESTful com Playwright e TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:ci": "playwright test --reporter=dot",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "qa",
+    "playwright",
+    "api",
+    "typescript"
+  ],
+  "author": "QA Analyst",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^20.10.0",
+    "dotenv": "^16.3.0",
+    "typescript": "^5.3.0"
+  }
+}
